@@ -18,8 +18,8 @@
 			</authEncryption>
 			<sharedKey>
 				<keyType>passPhrase</keyType>
-				<protected>false</protected>
-				<keyMaterial>3D4H3265EE</keyMaterial>
+				<protected>false</protected> <!-- Change form true -> false -->
+				<keyMaterial>3D4H3265EE</keyMaterial> <!-- Change the password here -->
 			</sharedKey>
 		</security>
 	</MSM>
